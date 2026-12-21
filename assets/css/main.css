@@ -258,6 +258,10 @@ a:hover {
   font-weight: 600;
 }
 
+.links .coming-soon {
+  color: #000;
+}
+
 .paper-highlight {
   color: #c62828;
   font-weight: 800;
